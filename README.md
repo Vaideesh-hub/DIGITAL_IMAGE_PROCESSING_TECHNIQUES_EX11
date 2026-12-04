@@ -3,8 +3,8 @@
 
 
 # DEVELOPED BY:
-## Name: Karnam Pareesh Naidu
-## Reg.no:212225230129
+## Name: Vaideeshwaran G
+## Reg.no:212225240178
 ## Date:04-12-2026
 ## Aim
 To implement the Huffman Coding algorithm using Python to perform lossless data compression by assigning variable-length binary codes to characters based on their frequency of occurrence.
